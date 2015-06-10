@@ -43,7 +43,10 @@ En el archivo **aplication.rb** ubicado en **app/config/aplication.rb**
     `end  `    
 `end  `
 
-En la terminal y dentro de la carpeta ejecutar → **bundle install**
+En la terminal y dentro de la carpeta ejecutar → **bundle install**  
+### Correr el servidor en localhost:3000
+Ejecutar **rails s**
+
 ## CREACIÓN DE LA APP EN RAILS:
 Nueva APP (consumir API) para más información sobre las app en Rails visita: <https://github.com/rails/rails>  
 Para crear la App con DB MySQL ejecutamos: **rails new -d mysql app_feeds**  
@@ -100,3 +103,5 @@ En el controlador se agrega el método:
 	`def mashable`  
 	`end`  
 `end`  
+### Correr el servidor en localhost:4000
+Ejecutar **rails s -p 4000**
