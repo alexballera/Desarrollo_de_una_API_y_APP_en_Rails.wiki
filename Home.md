@@ -105,3 +105,4 @@ En el controlador se agrega el método:
 `end`  
 ### Correr el servidor en localhost:4000
 Ejecutar **rails s -p 4000**
+En el navegador ir a la dirección **http://localhost:4000**
