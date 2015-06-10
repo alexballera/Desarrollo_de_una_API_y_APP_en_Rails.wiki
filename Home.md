@@ -84,13 +84,13 @@ linea 6: → **\*= require twitter-bootstrap-static/fontawesome**
 Eliminar archivo bootstrap_and_overrides  
 Pegar las 2 líneas anteriores en el archivo **aplication.css** ubicado en:  
 **app/assets/stylesheets/aplication.css** pegarlas luego de la línea 13 que tiene escrito  
-***= require_tree .**
+**\*= require_tree .**
 ### Generar el LAYOUT (index, mashable, digg, reddit, digg)
 Ejecutar → **rails g bootstrap:layout NOMBRE**  
-Mover el archivo a la carpeta** app/views/feeds**  
+Mover el archivo a la carpeta **app/views/feeds**  
 Configurar route agregando la ruta root **'feeds#index'**  
 ### Dándole Dinamismo a la App con Javascript
-Agregar los archivos **.js **en la ruta: **app/assets/javascripts/**
+Agregar los archivos **.js** en la ruta: **app/assets/javascripts/**
 ### Dándole Estilo a la App
 El estilo a la app se agregan en el archivo **application.css** ubicado en la ruta:  
 **app/assets/stylesheets/application.css**  
