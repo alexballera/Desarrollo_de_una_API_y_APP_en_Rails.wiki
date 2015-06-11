@@ -88,7 +88,7 @@ Pegar las 2 líneas anteriores en el archivo **aplication.css** ubicado en:
 ### Generar el LAYOUT (index, mashable, digg, reddit, digg)
 Ejecutar → **rails g bootstrap:layout NOMBRE**  
 Mover el archivo a la carpeta **app/views/feeds**  
-Configurar route agregando la ruta root **'feeds#index'**  
+Configurar route agregando la ruta **root 'feeds#index'**  
 ### Dándole Dinamismo a la App con Javascript
 Agregar los archivos **.js** en la ruta: **app/assets/javascripts/**
 ### Dándole Estilo a la App
